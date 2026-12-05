@@ -8,7 +8,7 @@
   "seasons": [
     {
       "year": 2026,
-      "overallPlace": 304,
+      "overallPlace": 306,
       "overallPoints": 240.337,
       "country": "IN",
       "countryPlace": 33,
@@ -24,5 +24,5 @@
     }
   ],
   "totalEvents": 105,
-  "fetchedAt": "2026-12-04T14:52:03.910Z"
+  "fetchedAt": "2026-12-05T15:38:16.875Z"
 }
