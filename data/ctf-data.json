@@ -107,7 +107,7 @@
     "event": "Outback Overflow",
     "place": 71,
     "points": 2750,
-    "ratingPoints": 0,
+    "ratingPoints": 10.161,
     "eventId": 3425,
     "year": 2026
   },
@@ -219,7 +219,7 @@
     "event": "WolvCTF 2026",
     "place": 183,
     "points": 2050,
-    "ratingPoints": 0,
+    "ratingPoints": 45.28,
     "eventId": 3049,
     "year": 2026
   },
@@ -339,7 +339,7 @@
     "event": "New Year CTF 2026",
     "place": 257,
     "points": 400,
-    "ratingPoints": 0.902,
+    "ratingPoints": 1.15,
     "eventId": 3021,
     "year": 2026
   },
@@ -365,14 +365,6 @@
     "points": 100,
     "ratingPoints": 1.921,
     "eventId": 3045,
-    "year": 2026
-  },
-  {
-    "event": "h4ckc0n 2026",
-    "place": 292,
-    "points": 1100,
-    "ratingPoints": 3.59,
-    "eventId": 3464,
     "year": 2026
   },
   {
@@ -555,7 +547,7 @@
     "event": "0xFUN CTF 2026",
     "place": 1025,
     "points": 51,
-    "ratingPoints": 0.064,
+    "ratingPoints": 0.065,
     "eventId": 3081,
     "year": 2026
   },
